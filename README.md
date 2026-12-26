@@ -39,21 +39,12 @@ I am a passionate Full Stack developer who turned a background in **Chemistry** 
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AnasOkasha-chambaam&show_icons=true&theme=radical&hide_border=true" height="150" alt="Anas Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnasOkasha-chambaam&layout=compact&theme=radical&hide_border=true" height="150" alt="Anas Top Languages" />
-</div>
-
----
-
 ## 📫 Let's Connect
 
-<a href="https://www.linkedin.com/in/anas-okasha-next-developer">
+<a href="https://www.linkedin.com/in/anasdevmind">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://x.com/AnasOkasha7">
+<a href="https://x.com/anasdevmind">
   <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
 </a>
 
