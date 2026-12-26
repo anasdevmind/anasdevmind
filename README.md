@@ -25,7 +25,6 @@ I am a passionate Full Stack developer who turned a background in **Chemistry** 
 
 **Tools:**
 ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
 
