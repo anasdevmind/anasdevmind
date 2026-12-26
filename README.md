@@ -33,8 +33,8 @@ I am a passionate Full Stack developer who turned a background in **Chemistry** 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **PicPerfect AI** 🎨 | SaaS AI image editing & generation platform with auth & payments. | `Next.js 15` `TS` `Cloudinary` `MongoDB` | |
-| **Handle-Mogie** 🛒 | Full-stack e-commerce for handmade products with custom checkout. | `Next.js 15` `Prisma` `PostgreSQL` | [Live Demo](handle-mogie.anasdevmind.com) |
-| **TripletAI** 🤖 | Real-time platform for managing Supervised Learning Triplets. | `Next.js 15` `Liveblocks` `Tailwind` | [Live Demo](triplet-ai.anasdevmind.com) |
+| **Handle-Mogie** 🛒 | Full-stack e-commerce for handmade products with custom checkout. | `Next.js 15` `Prisma` `PostgreSQL` | [Live Demo](https://handle-mogie.anasdevmind.com) |
+| **TripletAI** 🤖 | Real-time platform for managing Supervised Learning Triplets. | `Next.js 15` `Liveblocks` `Tailwind` | [Live Demo](https://triplet-ai.anasdevmind.com) |
 
 ---
 
